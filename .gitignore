@@ -5,4 +5,7 @@ coverage/
 .DS_Store
 *.log
 !.env.example
-config.bat
+
+# Local environment files hold secrets
+.env
+.env*.local
